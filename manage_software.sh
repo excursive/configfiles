@@ -481,7 +481,7 @@ manage_vim_lightline() {
 
 
 manage_gallery_dl() {
-  local gallery_dl_version='43819a93d146a8bee6325df79e839a92e699dfeb'
+  local gallery_dl_version='fcc8fb3118f5ffd80f39fd33df5e4c5b4669ce3f'
   
   local gallery_dl_dir="${PWD}/gallery-dl"
   
@@ -500,7 +500,7 @@ python3 '"${escaped_gallery_dl_path}"' "$@"'
 
 
 manage_yt_dlp() {
-  local yt_dlp_version='f264a6cbd1f630894da0f368df00f8aae50140e0'
+  local yt_dlp_version='8e2116f51251506f0f041f089695a375b528ed4b'
   
   local yt_dlp_dir="${PWD}/yt-dlp"
   

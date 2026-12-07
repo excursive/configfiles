@@ -43,6 +43,7 @@ flatpak install flathub fm.reaper.Reaper
 
 #flatpak install flathub com.visualstudio.code
 flatpak install flathub org.kde.okteta
+flatpak install flathub net.werwolv.ImHex
 flatpak install flathub org.godotengine.Godot
 flatpak install flathub org.famistudio.FamiStudio
 
