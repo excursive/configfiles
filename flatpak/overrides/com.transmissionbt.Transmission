@@ -1,3 +1,4 @@
 [Context]
 shared=network
-filesystems=xdg-download/torrents;xdg-run/gvfsd:ro
+devices=!dri
+filesystems=!/mnt;!/media;xdg-download/torrents;xdg-run/gvfsd:ro

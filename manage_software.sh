@@ -500,7 +500,7 @@ python3 '"${escaped_gallery_dl_path}"' "$@"'
 
 
 manage_yt_dlp() {
-  local yt_dlp_version='8e2116f51251506f0f041f089695a375b528ed4b'
+  local yt_dlp_version='86991dfea6bcfd83eb25c29579026f60460aed13'
   
   local yt_dlp_dir="${PWD}/yt-dlp"
   
