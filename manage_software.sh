@@ -481,7 +481,7 @@ manage_vim_lightline() {
 
 
 manage_gallery_dl() {
-  local gallery_dl_version='fcc8fb3118f5ffd80f39fd33df5e4c5b4669ce3f'
+  local gallery_dl_version='f99f1cca7ed9bcdab3c0409c44d395c0884e37d6'
   
   local gallery_dl_dir="${PWD}/gallery-dl"
   
