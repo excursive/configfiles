@@ -8,7 +8,7 @@
         "cookies": null,
         "cookies-update": true,
         "proxy": null,
-        "skip": false,
+        "skip": "abort:30",
 
         "retries": 4,
         "timeout": 30.0,
@@ -477,7 +477,7 @@
         {
             "name" : "compare",
             "action": "enumerate",
-            "equal": "abort:5",
+            "equal": "abort:999999",
             "shallow": false
         },
 
