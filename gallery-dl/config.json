@@ -4,7 +4,6 @@
         "base-directory": "./gallery-dl/",
         "parent-directory": false,
         "postprocessors": ["identical", "write_after_metadata"],
-        "archive": ["gallery-dl", "{category}.sqlite3"],
         "cookies": null,
         "cookies-update": true,
         "proxy": null,
@@ -488,7 +487,6 @@
             "directory": ".",
             "filename": "id-{id}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -499,7 +497,6 @@
             "directory": ".",
             "filename": "album_id-{album[id]}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -510,7 +507,6 @@
             "directory": ".",
             "filename": "{id}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -521,7 +517,6 @@
             "directory": ".",
             "filename": "{post_id}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -532,7 +527,6 @@
             "directory": ".",
             "filename": "{author[id]}-{tweet_id}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -543,7 +537,6 @@
             "directory": ".",
             "filename": "{subcategory}.{date!T}.json",
             "event": "post",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
@@ -554,7 +547,6 @@
             "directory": ".",
             "extension": "json",
             "event": "after",
-            "archive": ["gallery-dl", "{category}-metadata.sqlite3"],
             "mtime": false
         },
 
