@@ -8,7 +8,7 @@
         "cookies": null,
         "cookies-update": true,
         "proxy": null,
-        "skip": "abort:30",
+        "skip": "abort:999999",
 
         "retries": 4,
         "timeout": 30.0,
